@@ -24,10 +24,8 @@ jobs:
           key: buildozer-global-${{ hashFiles('buildozer.spec') }}-${{ steps.get-date.outputs.date }}
 
       - name: Build with Buildozer
-        uses: ArtemSBulgakov/buildozer-action@v1
+        uses: digreatbrian/buildozer-action@v2
         with:
-          buildozer_version: master
-          python_version: 3.11
           command: buildozer android debug
 
       - name: Upload APK
