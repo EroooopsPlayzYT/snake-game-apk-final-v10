@@ -24,7 +24,7 @@ jobs:
           key: buildozer-global-${{ hashFiles('buildozer.spec') }}-${{ steps.get-date.outputs.date }}
 
       - name: Build with Buildozer
-        uses: kivy/buildozer-action@v1
+        uses: kivy/buildozer-action@master
         with:
           buildozer_version: master
           python_version: 3.11
